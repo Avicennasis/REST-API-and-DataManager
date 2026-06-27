@@ -86,7 +86,7 @@ class EventController extends Controller
      *
      * @param int         $eventID
      *
-     * @return respone    200
+     * @return response    200
      */
     public function delete(int $eventID)
     {

@@ -87,7 +87,7 @@ class SessionController extends Controller
      *
      * @param int         $sessionID
      *
-     * @return respone    200
+     * @return response    200
      */
     public function delete(int $sessionID)
     {

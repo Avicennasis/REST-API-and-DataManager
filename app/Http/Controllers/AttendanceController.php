@@ -80,7 +80,7 @@ class AttendanceController extends Controller
      * @param int         $sessionID
      * @param int         $userID
      *
-     * @return respone    200
+     * @return response    200
      */
     public function delete(int $sessionID, int $userID)
     {

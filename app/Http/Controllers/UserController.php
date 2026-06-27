@@ -88,7 +88,7 @@ class UserController extends Controller
      *
      * @param int         $userID
      *
-     * @return respone    200
+     * @return response    200
      */
     public function delete(int $userID)
     {
